@@ -5,3 +5,5 @@ To do:
 * Replace / add images. 
 * Replace / add sound. 
 * Add comments to code. 
+* Delete useless code. 
+* Have all files saved and run locally. 
